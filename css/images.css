@@ -1,0 +1,178 @@
+
+footer{
+	position: absolute;
+	width: 100%;
+  font-weight:500;
+  background:rgba(56, 54, 55, 0.904);
+	min-height: 300px;
+	padding: 20px 50px;
+	display: flex;
+  top: 230rem;
+	justify-content: center;
+	align-items: center;
+	flex-direction: column;
+
+    
+
+}
+
+.row {
+	display: -ms-flexbox; /* IE10 */
+	display: flex;
+	-ms-flex-wrap: wrap; /* IE10 */
+	flex-wrap: wrap;
+	padding: 9% 0%;
+	z-index: -1;
+	transition: 2s;
+	
+          }
+          
+          /* Create four equal columns that sits next to each other */
+          .column {
+	-ms-flex: 25%; /* IE10 */
+	flex: 25%;
+	max-width: 25%;
+	
+	padding: 0 4px;
+          }
+          
+          .column img {
+	
+	vertical-align: middle;
+	width: 100%;
+          }
+          
+
+
+          /* Responsive layout - makes a two column-layout instead of four columns */
+		  @media screen and (min-width: 1351px){
+			footer{
+				top: 280rem;
+			}
+		  }
+		 
+		  @media screen and (max-width: 1300px){
+			footer{
+				top: 220rem;
+			}
+		  }
+
+		  @media screen and (max-width: 1250px){
+			footer{
+				top: 210rem;
+			}
+		  }
+		  @media screen and (max-width: 1170px){
+			footer{
+				top: 200rem;
+			}
+		  }
+		  @media screen and (max-width: 1030px){
+			footer{
+				top: 170rem;
+			}
+		  }
+		
+
+		  @media screen and (max-width: 980px){
+			footer{
+				top: 160rem;
+			}
+		  }
+		
+		  @media screen and (max-width: 900px){
+			footer{
+				top: 150rem;
+			}
+		  }
+		  @media screen and (max-width: 820px) {
+	.column {
+	  -ms-flex: 50%;
+	  flex: 50%;
+	  max-width: 50%;
+	}
+
+	#mainhedingicon{
+	font-size: 27px;
+	}
+ .row{
+	padding: 12% 0%;
+ }
+
+ footer{
+	top: 500rem;
+}
+
+          }
+          @media screen and (max-width: 780px){
+			footer{
+				top: 490rem;
+			}
+		  }
+		  @media screen and (max-width: 750px){
+			footer{
+				top: 460rem;
+			}
+		  }
+		  @media screen and (max-width: 720px){
+			footer{
+				top: 438rem;
+			}
+		  }
+		  @media screen and (max-width: 675px){
+			footer{
+				top: 410rem;
+			}
+
+		  }
+
+		  @media screen and (max-width: 630px){
+			footer{
+				top: 400rem;
+			}
+		  }
+          /* Responsive layout - makes the two columns stack on top of each other instead of next to each other */
+          @media screen and (max-width: 600px) {
+	.column {
+	  -ms-flex: 100%;
+	  flex: 100%;
+	  max-width: 100%;
+	}
+
+	.heading{
+		font-size: 22px;
+	}
+	#mainhedingicon{
+		font-size: 22px;
+		}
+
+		
+			footer{
+				top: 1420rem;
+			}
+		  
+          }
+
+		  @media screen and (max-width: 500px){
+			footer{
+				top: 1180rem;
+			}
+		  }
+
+		  @media screen and (max-width: 450px){
+			footer{
+				top: 1080rem;
+			}
+		  }
+
+		  @media screen and (max-width: 400px){
+			footer{
+				top: 960rem;
+			}
+		  }
+
+		  @media screen and (max-width: 350px){
+			footer{
+				top: 840rem;
+			}
+		  }

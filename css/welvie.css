@@ -1,0 +1,122 @@
+footer{
+    position: absolute;
+    width: 100%;
+    font-weight:500;
+    background:rgba(56, 54, 55, 0.904);
+    min-height: 300px;
+    padding: 20px 50px;
+    display: flex;
+    top: 285rem;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+      
+    
+    }
+
+    .welvideo{
+        position: absolute;
+        width: 80%;
+        top: 15rem;
+        border-radius: 14px;
+        left: 10%;
+        align-items: center;
+    }
+
+    @media (max-width: 1320px) {
+       
+    
+      
+      footer{
+      top: 435rem;
+      }
+      }
+      
+      
+      @media (max-width: 1160px) {
+
+      footer{
+      top: 435rem;
+      }
+      }
+      
+      @media (max-width: 1000px) {
+       
+    
+      
+      footer{
+      top: 435rem;
+      }
+      }
+      
+      @media (max-width: 950px) {
+     
+      footer{
+      top: 250rem;
+      }
+      }
+      
+      @media (max-width: 880px) {
+       
+      
+      footer{
+      top: 260rem;
+      }
+      }
+      
+      @media (max-width: 715px) {
+    
+      
+      footer{
+      top: 265rem;
+      }
+
+      }
+      
+      
+      
+      @media (max-width: 600px) {
+    
+      
+      footer{
+      top: 30rem;
+      }
+      }
+      
+      
+      @media (max-width: 550px) {
+      
+      
+      footer{
+      top: 265rem;
+      }
+      
+      }
+      
+      @media (max-width: 445px){
+       
+      footer{
+        top: 260rem;
+        }
+      
+      }
+      
+      
+      @media (max-width: 400px) {
+       
+      footer{
+        top: 255rem;
+        }
+      
+      }
+      
+      
+      @media (max-width: 265px) {
+       
+      footer{
+      top: 260rem;
+      }
+      
+
+      }
+      

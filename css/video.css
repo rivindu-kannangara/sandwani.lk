@@ -1,0 +1,48 @@
+.video-container{
+    display: flex;
+	margin-top: 113px;
+    justify-content: center;
+    flex-wrap: wrap;
+	position: relative;
+    z-index: -1;
+}
+
+.video-container .video{
+    height: 25rem;
+    width: 35rem;
+    margin: 2rem;
+    
+    overflow: hidden;
+    border-radius: 1rem;
+}
+
+.video-container .video iframe{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    outline: none;
+    border: none;
+    cursor: pointer;
+}
+footer{
+	position: absolute;
+	width: 100%;
+  font-weight:500;
+  background:rgba(56, 54, 55, 0.904);
+	min-height: 300px;
+	padding: 20px 50px;
+	display: flex;
+  top: 100%;
+	justify-content: center;
+	align-items: center;
+	flex-direction: column;
+    
+
+}
+
+@media (max-width: 920px) {
+    .video-container .video{
+padding: 0% 0%;
+
+}
+  } 

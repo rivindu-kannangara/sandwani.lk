@@ -1,0 +1,93 @@
+.timetable{
+  position: absolute;
+  background:transparent;
+  width: 100%;
+  margin: 11% 0%;
+  transition: 2s;
+  border: 0;
+  padding: 22px;
+}
+
+
+footer{
+position: absolute;
+width: 100%;
+font-weight:500;
+background:rgba(56, 54, 55, 0.904);
+min-height: 300px;
+padding: 20px 50px;
+display: flex;
+top: 55rem;
+justify-content: center;
+align-items: center;
+flex-direction: column;
+  
+
+}
+.head{
+  color: antiquewhite;
+  text-align: left;
+  text-decoration: underline;
+
+
+}
+
+
+.date{
+  color: rgb(241, 240, 238);
+  font-size: 17px;
+  text-align: left;
+  height: 12%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+@media (max-width: 950px) {
+  .timetable{
+z-index: -1;
+margin: 8% 0%;
+} 
+
+
+}
+
+@media (max-width: 600px) {
+  .timetable{
+      margin: 10% 0%; 
+}
+
+footer{
+top: 60rem;
+}
+}
+
+@media (max-width: 450px) {
+
+
+  footer{
+    top: 80rem;
+  }
+    }
+
+@media (max-width: 340px) {
+
+
+footer{
+top: 80rem;
+}
+}
+
+@media (max-width: 310px) {
+
+
+  footer{
+    top: 100rem;
+  }
+    }
+
+    @media (max-width: 290px) {
+
+
+      footer{
+        top: 120rem;
+      }
+        }

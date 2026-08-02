@@ -1,0 +1,462 @@
+.Grade6{
+    position: absolute;
+    background:rgba(79, 80, 87, 0.555);
+    width: 100%;
+    margin: 11% 0%;
+    transition: 2s;
+  }
+  
+  .Grade7{
+  position: absolute;
+  background:rgba(79, 80, 87, 0.555);
+  width: 100%;
+  margin: 51% 0%;
+  transition: 2s;
+  }
+  
+  .Grade8{
+  position: absolute;
+  background:rgba(79, 80, 87, 0.555);
+  width: 100%;
+  margin: 91% 0%;
+  transition: 2s;
+  }
+  
+  .Grade9{
+  position: absolute;
+  background:rgba(79, 80, 87, 0.555);
+  width: 100%;
+  margin: 131% 0%;
+  transition: 2s;
+  }
+  
+  .Grade10{
+  position: absolute;
+  background:rgba(79, 80, 87, 0.555);
+  width: 100%;
+  margin: 171% 0%;
+  transition: 2s;
+  }
+  
+  .Gradeol{
+  position: absolute;
+  background:rgba(79, 80, 87, 0.555);
+  width: 100%;
+  margin: 211% 0%;
+  transition: 2s;
+  }.Gradeal{
+  position: absolute;
+  background:rgba(79, 80, 87, 0.555);
+  width: 100%;
+  margin: 251% 0%;
+  transition: 2s;
+  }
+  
+  
+  .timetable:hover{
+    background: rgba(71, 71, 71, 0.849);
+  }
+  
+  footer{
+  position: absolute;
+  width: 100%;
+  font-weight:500;
+  background:rgba(56, 54, 55, 0.904);
+  min-height: 300px;
+  padding: 20px 50px;
+  display: flex;
+  top: 285rem;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+    
+  
+  }
+  .head{
+    color: rgb(255, 255, 255);
+  
+  }
+  
+  .data{
+    color: antiquewhite;
+    font-size: 19px;
+    text-align: center;
+    height: 122px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  
+  .date{
+    color: antiquewhite;
+    font-size: 19px;
+    text-align: left;
+    height: 12%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  .downloadbtn{
+  background-color: rgb(68, 5, 97);
+  border: none;
+  color: white;
+  padding: 12px 30px;
+  cursor: pointer;
+  font-size: 20px;
+  text-decoration: none;
+  }
+  @media (max-width: 1320px) {
+    .timetable{
+  z-index: -1;
+  margin: 8% 0%;
+  } 
+  
+  .Grade7{
+    top: 9rem;
+  }
+  
+  .Grade8{
+    top: 13rem;
+  }
+  
+  .Grade9{
+    top: 17rem;
+  }
+  
+  .Grade10{
+    top: 21rem;
+  }
+  
+  .Gradeol{
+    top: 25rem;
+  }
+  
+  .Gradeal{
+    top: 29rem;
+  }
+  
+  footer{
+  top: 435rem;
+  }
+  }
+  
+  
+  @media (max-width: 1160px) {
+    .timetable{
+  z-index: -1;
+  margin: 8% 0%;
+  } 
+  
+  .Grade7{
+    top: 13rem;
+  }
+  
+  .Grade8{
+    top: 21rem;
+  }
+  
+  .Grade9{
+    top: 29rem;
+  }
+  
+  .Grade10{
+    top: 37rem;
+  }
+  
+  .Gradeol{
+    top: 45rem;
+  }
+  
+  .Gradeal{
+    top: 53rem;
+  }
+  
+  footer{
+  top: 435rem;
+  }
+  }
+  
+  @media (max-width: 1000px) {
+    .timetable{
+  z-index: -1;
+  margin: 8% 0%;
+  } 
+  
+  .Grade7{
+    top: 16rem;
+  }
+  
+  .Grade8{
+    top: 27rem;
+  }
+  
+  .Grade9{
+    top: 38rem;
+  }
+  
+  .Grade10{
+    top: 49rem;
+  }
+  
+  .Gradeol{
+    top:60rem;
+  }
+  
+  .Gradeal{
+    top: 71rem;
+  }
+  
+  footer{
+  top: 435rem;
+  }
+  }
+  
+  @media (max-width: 950px) {
+    .timetable{
+  z-index: -1;
+  margin: 8% 0%;
+  } 
+  
+  footer{
+  top: 250rem;
+  }
+  }
+  
+  @media (max-width: 880px) {
+    .timetable{
+  z-index: -1;
+  margin: 8% 0%;
+  } 
+  
+  .Grade7{
+    top: 20rem;
+  }
+  
+  .Grade8{
+    top: 35rem;
+  }
+  
+  .Grade9{
+    top: 50rem;
+  }
+  
+  .Grade10{
+    top: 65rem;
+  }
+  
+  .Gradeol{
+    top:80rem;
+  }
+  
+  .Gradeal{
+    top: 95rem;
+  }
+  
+  footer{
+  top: 260rem;
+  }
+  }
+  
+  @media (max-width: 715px) {
+    .timetable{
+  z-index: -1;
+  margin: 8% 0%;
+  } 
+  
+  .Grade7{
+    top: 23rem;
+  }
+  
+  .Grade8{
+    top: 42rem;
+  }
+  
+  .Grade9{
+    top: 61rem;
+  }
+  
+  .Grade10{
+    top: 80rem;
+  }
+  
+  .Gradeol{
+    top:99rem;
+  }
+  
+  .Gradeal{
+    top: 118rem;
+  }
+  
+  footer{
+  top: 265rem;
+  }
+  
+  .downloadbtn{
+    padding: 12px 18px;
+    font-size: 12px;
+  }
+  }
+  
+  
+  
+  @media (max-width: 600px) {
+    .timetable{
+        margin: 10% 0%; 
+  }
+  
+  footer{
+  top: 30rem;
+  }
+  }
+  
+  
+  @media (max-width: 550px) {
+    .timetable{
+  z-index: -1;
+  margin: 8% 0%;
+  } 
+  
+  .Grade7{
+    top: 26rem;
+  }
+  
+  .Grade8{
+    top: 49rem;
+  }
+  
+  .Grade9{
+    top: 72rem;
+  }
+  
+  .Grade10{
+    top: 95rem;
+  }
+  
+  .Gradeol{
+    top:118rem;
+  }
+  
+  .Gradeal{
+    top: 141rem;
+  }
+  
+  footer{
+  top: 265rem;
+  }
+  
+  .data{
+    font-size: 15px;
+  }
+  
+  .downloadbtn{
+    padding: 12px 18px;
+    font-size: 12px;
+  }
+  }
+  
+  @media (max-width: 445px){
+    .downloadbtn{
+      padding: 2px 10px;
+      font-size: 10px;
+    }
+  .head{
+    font-size: 13px;
+  }
+  
+  .date{
+    font-size: 11px;
+  }
+  footer{
+    top: 260rem;
+    }
+  
+  }
+  
+  
+  @media (max-width: 400px) {
+    .timetable{
+  z-index: -1;
+  margin: 8% 0%;
+  } 
+  
+  .Grade7{
+    top: 29rem;
+  }
+  
+  .Grade8{
+    top: 55rem;
+  }
+  
+  .Grade9{
+    top: 81rem;
+  }
+  
+  .Grade10{
+    top: 107rem;
+  }
+  
+  .Gradeol{
+    top:133rem;
+  }
+  
+  .Gradeal{
+    top: 160rem;
+  }
+  
+  footer{
+    top: 255rem;
+    }
+  
+  .data{
+    font-size: 15px;
+  }
+  
+  .downloadbtn{
+    padding: 1px 2px;
+    font-size: 09px;
+  }
+  }
+  
+  
+  @media (max-width: 265px) {
+    .timetable{
+  z-index: -1;
+  margin: 8% 0%;
+  } 
+  
+  .Grade7{
+    top: 32rem;
+  }
+  
+  .Grade8{
+    top: 62rem;
+  }
+  
+  .Grade9{
+    top: 92rem;
+  }
+  
+  .Grade10{
+    top: 122rem;
+  }
+  
+  .Gradeol{
+    top:152rem;
+  }
+  
+  .Gradeal{
+    top: 182rem;
+  }
+  
+  footer{
+  top: 260rem;
+  }
+  
+  .data{
+    font-size: 15px;
+  }
+  
+  .downloadbtn{
+    padding: 1px 2px;
+    font-size: 09px;
+  }
+  }
+  

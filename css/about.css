@@ -1,0 +1,135 @@
+
+.discription1{
+	position: relative;
+	color: rgb(235, 220, 220);
+	padding: 11% 1%;
+	font-size: 1.1rem;
+	z-index: -1;
+	text-align: justify;
+	font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+          }
+.manimage{
+
+	border-radius: 8rem;
+	width: 30%;
+	height: 40%;
+	
+}
+		  .gmap_canvas {
+			overflow:hidden;
+			background:none;
+			height:600px;
+			top: 754px;
+			width:100%;
+			z-index: -1;
+					 }
+		
+		.mapouter{position:relative;
+				text-align:center;
+				height:500px;
+				width:90%;
+				top: 34px;
+				z-index: -1;
+			}
+		
+		.mapouter .map{
+				position: relative;
+				color: rgb(247, 252, 252);
+				top: -16px;
+				font-size: 39PX;
+				width: 100%;
+				right: 1270px;
+				z-index: -1;
+					  }
+				  
+				  * {
+			box-sizing: border-box;
+				  }
+				  
+		.responsive {
+			padding: 0 0px;
+			float: left;
+			z-index: -1;
+			width: 24.99999%;
+				  }	
+				  
+				  footer{
+					position: absolute;
+					width: 100%;
+				  font-weight:500;
+				  background:rgba(56, 54, 55, 0.904);
+					min-height: 300px;
+					padding: 20px 50px;
+					display: flex;
+				    top: 169rem;
+					justify-content: center;
+					align-items: center;
+					flex-direction: column;
+					
+				
+				}
+
+				@media (max-width: 1400px){
+					footer{
+						top: 120rem;
+					}
+				}
+
+				@media (max-width: 1300px){
+					footer{
+						top: 118rem;
+					}
+				}
+
+				@media (max-width: 1200px){
+					footer{
+						top: 115rem;
+					}
+				}
+
+				@media (max-width: 1000px){
+					footer{
+						top: 109rem;
+					}
+				}
+
+				  @media (max-width: 800px) {
+				
+					.discription1{
+						font-size: 1.2rem;
+					}
+
+					footer{
+						top: 105rem;
+					}
+				}
+				  		  
+
+				  @media (max-width: 600px) {
+					.manimage{
+						width: 55%;
+					}
+
+					footer{
+						top: 103rem;
+					}
+				
+					.discription1{
+						font-size: 1rem;
+					}
+				}
+				@media (max-width: 520px) {
+				
+
+					footer{
+						top: 109rem;
+					}
+				}
+
+				@media (max-width: 420px) {
+				
+
+					footer{
+						top: 100rem;
+					}
+				}
